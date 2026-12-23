@@ -84,7 +84,7 @@ Each array element occupies 8 bytes because it is a 64-bit integer. Therefore, t
 
 ### Screenshot 2 – Addressing Modes
 
-![Addressing Modes](docs/addressing.png)
+![Addressing Modes](docs/adressing.png)
 
 This screenshot demonstrates different memory addressing methods and the retrieved array values.
 
