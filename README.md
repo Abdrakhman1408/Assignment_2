@@ -57,7 +57,7 @@ Smaller registers are parts of larger registers. Modifying AL or AX changes only
 
 ### Screenshot 1 – Register Organization
 
-![Register Organization](docs/screenshots/registers.png)
+![Register Organization](docs/registers.png)
 
 This screenshot demonstrates register values, register relationships, and special-purpose registers in the SASM debugger.
 
@@ -84,7 +84,7 @@ Each array element occupies 8 bytes because it is a 64-bit integer. Therefore, t
 
 ### Screenshot 2 – Addressing Modes
 
-![Addressing Modes](docs/screenshots/addressing.png)
+![Addressing Modes](docs/addressing.png)
 
 This screenshot demonstrates different memory addressing methods and the retrieved array values.
 
@@ -116,7 +116,7 @@ Processor flags describe the results of arithmetic operations.
 
 ### Screenshot 3 – Processor Flags
 
-![Processor Flags](docs/screenshots/flags.png)
+![Processor Flags](docs/flags.png)
 
 This screenshot demonstrates the processor flag experiments and their results in the SASM debugger.
 
@@ -149,7 +149,7 @@ The NOT instruction does not modify processor flags.
 
 ### Screenshot 4 – Bitwise Operations
 
-![Bitwise Operations](docs/screenshots/bitwise.png)
+![Bitwise Operations](docs/bitwise.png)
 
 This screenshot demonstrates the results of AND, OR, XOR, and NOT operations.
 
